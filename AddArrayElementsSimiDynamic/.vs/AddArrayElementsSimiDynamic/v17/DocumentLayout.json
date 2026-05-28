@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\AddArrayElementsSimiDynamic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E7555CA-C7B9-4D35-8A3C-014DCE3FFED4}|AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0E7555CA-C7B9-4D35-8A3C-014DCE3FFED4}|AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.vcxproj|solutionrelative:AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddArrayElementsSimiDynamic.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp",
+              "RelativeDocumentMoniker": "AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp",
+              "RelativeToolTip": "AddArrayElementsSimiDynamic\\AddArrayElementsSimiDynamic.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T13:11:11.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

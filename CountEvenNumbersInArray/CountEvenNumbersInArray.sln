@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CountEvenNumbersInArray", "CountEvenNumbersInArray\CountEvenNumbersInArray.vcxproj", "{814EAA08-FFDB-4D60-90E1-772204BEDF3F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Debug|x64.ActiveCfg = Debug|x64
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Debug|x64.Build.0 = Debug|x64
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Debug|x86.ActiveCfg = Debug|Win32
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Debug|x86.Build.0 = Debug|Win32
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Release|x64.ActiveCfg = Release|x64
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Release|x64.Build.0 = Release|x64
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Release|x86.ActiveCfg = Release|Win32
+		{814EAA08-FFDB-4D60-90E1-772204BEDF3F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E52B1435-7997-45E6-9AE8-FB23FD33D28D}
+	EndGlobalSection
+EndGlobal

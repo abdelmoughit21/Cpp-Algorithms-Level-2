@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ReturnNumberIndexInArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA4FD5C-C89B-4FE2-BACD-7D038B9A19F0}|ReturnNumberIndexInArray\\ReturnNumberIndexInArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CDA4FD5C-C89B-4FE2-BACD-7D038B9A19F0}|ReturnNumberIndexInArray\\ReturnNumberIndexInArray.vcxproj|solutionrelative:ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReturnNumberIndexInArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp",
+              "RelativeDocumentMoniker": "ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp",
+              "RelativeToolTip": "ReturnNumberIndexInArray\\ReturnNumberIndexInArray.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T12:33:19.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

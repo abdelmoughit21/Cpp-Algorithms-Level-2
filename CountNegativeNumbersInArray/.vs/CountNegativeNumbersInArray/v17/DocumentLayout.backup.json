@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountNegativeNumbersInArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE85221-FB82-4C45-B8FD-A1FF8528937E}|CountNegativeNumbersInArray\\CountNegativeNumbersInArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EE85221-FB82-4C45-B8FD-A1FF8528937E}|CountNegativeNumbersInArray\\CountNegativeNumbersInArray.vcxproj|solutionrelative:CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountNegativeNumbersInArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp",
+              "RelativeDocumentMoniker": "CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp",
+              "RelativeToolTip": "CountNegativeNumbersInArray\\CountNegativeNumbersInArray.cpp",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T15:12:21.353Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

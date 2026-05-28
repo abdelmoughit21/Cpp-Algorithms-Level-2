@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\InvertedPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D267DA-887E-43DD-B411-81E3F539EA56}|InvertedPattern\\InvertedPattern.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\InvertedPattern\\InvertedPattern\\InvertedPattern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D7D267DA-887E-43DD-B411-81E3F539EA56}|InvertedPattern\\InvertedPattern.vcxproj|solutionrelative:InvertedPattern\\InvertedPattern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvertedPattern.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\InvertedPattern\\InvertedPattern\\InvertedPattern.cpp",
+              "RelativeDocumentMoniker": "InvertedPattern\\InvertedPattern.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\InvertedPattern\\InvertedPattern\\InvertedPattern.cpp",
+              "RelativeToolTip": "InvertedPattern\\InvertedPattern.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T14:59:59.007Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\IsPalindromArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA180A42-4FD9-402A-B32B-0593E4A9DC89}|IsPalindromArray\\IsPalindromArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\IsPalindromArray\\IsPalindromArray\\IsPalindromArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AA180A42-4FD9-402A-B32B-0593E4A9DC89}|IsPalindromArray\\IsPalindromArray.vcxproj|solutionrelative:IsPalindromArray\\IsPalindromArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IsPalindromArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\IsPalindromArray\\IsPalindromArray\\IsPalindromArray.cpp",
+              "RelativeDocumentMoniker": "IsPalindromArray\\IsPalindromArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\IsPalindromArray\\IsPalindromArray\\IsPalindromArray.cpp",
+              "RelativeToolTip": "IsPalindromArray\\IsPalindromArray.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T14:38:05.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

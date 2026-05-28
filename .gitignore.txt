@@ -1,0 +1,10 @@
+# Visual Studio junk folders
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.aps
+*.intermediate.tlog
+*.lastbuildstate

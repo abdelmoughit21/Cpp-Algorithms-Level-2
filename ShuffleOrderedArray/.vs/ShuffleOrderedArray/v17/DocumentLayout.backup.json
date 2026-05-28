@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ShuffleOrderedArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80D08345-C003-4650-9B24-BD91AA3B826F}|ShuffleOrderedArray\\ShuffleOrderedArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ShuffleOrderedArray\\ShuffleOrderedArray\\ShuffleOrderedArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80D08345-C003-4650-9B24-BD91AA3B826F}|ShuffleOrderedArray\\ShuffleOrderedArray.vcxproj|solutionrelative:ShuffleOrderedArray\\ShuffleOrderedArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShuffleOrderedArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ShuffleOrderedArray\\ShuffleOrderedArray\\ShuffleOrderedArray.cpp",
+              "RelativeDocumentMoniker": "ShuffleOrderedArray\\ShuffleOrderedArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\ShuffleOrderedArray\\ShuffleOrderedArray\\ShuffleOrderedArray.cpp",
+              "RelativeToolTip": "ShuffleOrderedArray\\ShuffleOrderedArray.cpp",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T11:34:55.105Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

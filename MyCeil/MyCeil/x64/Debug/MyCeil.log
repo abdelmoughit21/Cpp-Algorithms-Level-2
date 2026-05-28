@@ -1,0 +1,3 @@
+﻿  MyCeil.cpp
+C:\Users\HP\Documents\Learning c++\MyCeil\MyCeil\MyCeil.cpp(27,16): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  MyCeil.vcxproj -> C:\Users\HP\Documents\Learning c++\MyCeil\x64\Debug\MyCeil.exe

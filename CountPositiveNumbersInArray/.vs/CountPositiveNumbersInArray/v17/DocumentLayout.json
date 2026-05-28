@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountPositiveNumbersInArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEB6A52F-D05E-4479-B02B-F79BEDA83614}|CountPositiveNumbersInArray\\CountPositiveNumbersInArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DEB6A52F-D05E-4479-B02B-F79BEDA83614}|CountPositiveNumbersInArray\\CountPositiveNumbersInArray.vcxproj|solutionrelative:CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountPositiveNumbersInArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp",
+              "RelativeDocumentMoniker": "CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp",
+              "RelativeToolTip": "CountPositiveNumbersInArray\\CountPositiveNumbersInArray.cpp",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T15:08:06.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

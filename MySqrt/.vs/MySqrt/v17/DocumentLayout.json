@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MySqrt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33A7E3C7-B813-4D60-AF02-D96F58DAC374}|MySqrt\\MySqrt.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MySqrt\\MySqrt\\MySqrt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{33A7E3C7-B813-4D60-AF02-D96F58DAC374}|MySqrt\\MySqrt.vcxproj|solutionrelative:MySqrt\\MySqrt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MySqrt.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MySqrt\\MySqrt\\MySqrt.cpp",
+              "RelativeDocumentMoniker": "MySqrt\\MySqrt.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MySqrt\\MySqrt\\MySqrt.cpp",
+              "RelativeToolTip": "MySqrt\\MySqrt.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T16:28:59.645Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

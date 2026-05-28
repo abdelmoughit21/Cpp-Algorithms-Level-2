@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\SumOf2ArraysToAThirdOne\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C300EC0B-AAB2-4EEF-8511-DD09218A7E60}|SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C300EC0B-AAB2-4EEF-8511-DD09218A7E60}|SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.vcxproj|solutionrelative:SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SumOf2ArraysToAThirdOne.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp",
+              "RelativeDocumentMoniker": "SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp",
+              "RelativeToolTip": "SumOf2ArraysToAThirdOne\\SumOf2ArraysToAThirdOne.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T11:22:33.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

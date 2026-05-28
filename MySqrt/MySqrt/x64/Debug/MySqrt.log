@@ -1,0 +1,3 @@
+﻿  MySqrt.cpp
+C:\Users\HP\Documents\Learning c++\MySqrt\MySqrt\MySqrt.cpp(18,15): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+  MySqrt.vcxproj -> C:\Users\HP\Documents\Learning c++\MySqrt\x64\Debug\MySqrt.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\Level 2\\GetRandomNumberFromTo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C685BB27-C234-4984-99A1-B04076A07B8D}|GetRandomNumberFromTo\\GetRandomNumberFromTo.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\Level 2\\GetRandomNumberFromTo\\GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C685BB27-C234-4984-99A1-B04076A07B8D}|GetRandomNumberFromTo\\GetRandomNumberFromTo.vcxproj|solutionrelative:GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetRandomNumberFromTo.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\Level 2\\GetRandomNumberFromTo\\GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp",
+              "RelativeDocumentMoniker": "GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\Level 2\\GetRandomNumberFromTo\\GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp",
+              "RelativeToolTip": "GetRandomNumberFromTo\\GetRandomNumberFromTo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T15:59:51.036Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

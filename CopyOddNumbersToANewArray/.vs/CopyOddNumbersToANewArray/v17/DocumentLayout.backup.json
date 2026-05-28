@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CopyOddNumbersToANewArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1654161F-55E3-4DB2-9646-7CFD76095522}|CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1654161F-55E3-4DB2-9646-7CFD76095522}|CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.vcxproj|solutionrelative:CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CopyOddNumbersToANewArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp",
+              "RelativeDocumentMoniker": "CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp",
+              "RelativeToolTip": "CopyOddNumbersToANewArray\\CopyOddNumbersToANewArray.cpp",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-21T14:09:33.252Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

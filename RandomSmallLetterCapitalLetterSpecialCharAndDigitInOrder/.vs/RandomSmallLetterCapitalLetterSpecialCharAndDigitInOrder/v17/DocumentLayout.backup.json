@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D622602E-3D97-4D4F-91F3-E2288B24F6D9}|RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D622602E-3D97-4D4F-91F3-E2288B24F6D9}|RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.vcxproj|solutionrelative:RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp",
+              "RelativeDocumentMoniker": "RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp",
+              "RelativeToolTip": "RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder\\RandomSmallLetterCapitalLetterSpecialCharAndDigitInOrder.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T16:08:04.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

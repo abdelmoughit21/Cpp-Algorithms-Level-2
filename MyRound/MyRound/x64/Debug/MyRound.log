@@ -1,0 +1,3 @@
+﻿  MyRound.cpp
+C:\Users\HP\Documents\Learning c++\MyRound\MyRound\MyRound.cpp(49,16): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  MyRound.vcxproj -> C:\Users\HP\Documents\Learning c++\MyRound\x64\Debug\MyRound.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MinOfRandomArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5A5BDB2-A5D6-4A8C-871F-2EF84DD7505C}|MinOfRandomArray\\MinOfRandomArray.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MinOfRandomArray\\MinOfRandomArray\\MinOfRandomArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A5A5BDB2-A5D6-4A8C-871F-2EF84DD7505C}|MinOfRandomArray\\MinOfRandomArray.vcxproj|solutionrelative:MinOfRandomArray\\MinOfRandomArray.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MinOfRandomArray.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MinOfRandomArray\\MinOfRandomArray\\MinOfRandomArray.cpp",
+              "RelativeDocumentMoniker": "MinOfRandomArray\\MinOfRandomArray.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\MinOfRandomArray\\MinOfRandomArray\\MinOfRandomArray.cpp",
+              "RelativeToolTip": "MinOfRandomArray\\MinOfRandomArray.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T17:47:36.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\EncryptDecryptText\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A61A4C-339A-4DF9-BE52-EDB2427335AB}|EncryptDecryptText\\EncryptDecryptText.vcxproj|C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\EncryptDecryptText\\EncryptDecryptText\\EncryptDecryptText.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F4A61A4C-339A-4DF9-BE52-EDB2427335AB}|EncryptDecryptText\\EncryptDecryptText.vcxproj|solutionrelative:EncryptDecryptText\\EncryptDecryptText.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EncryptDecryptText.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\EncryptDecryptText\\EncryptDecryptText\\EncryptDecryptText.cpp",
+              "RelativeDocumentMoniker": "EncryptDecryptText\\EncryptDecryptText.cpp",
+              "ToolTip": "C:\\Users\\HP\\Documents\\Learning c\u002B\u002B\\EncryptDecryptText\\EncryptDecryptText\\EncryptDecryptText.cpp",
+              "RelativeToolTip": "EncryptDecryptText\\EncryptDecryptText.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-20T15:44:16.743Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
